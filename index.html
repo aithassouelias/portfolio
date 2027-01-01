@@ -414,6 +414,9 @@ a.company-logo{transition:border-color .2s}a.company-logo:hover{border-color:var
  .team a{display:inline-block;padding:8px 0 4px}
 }
 @media(max-width:350px){.hero h1{font-size:43px}.actions{grid-template-columns:1fr}.path-label{font-size:11.5px}}
+.typed:after{content:"";display:inline-block;width:2px;height:1.1em;margin-left:3px;vertical-align:-.15em;background:currentColor;animation:caret 1s steps(1) infinite}
+@keyframes caret{50%{opacity:0}}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 /* ===== Experience: one card per company. Tinted header = company, white rows = roles ===== */
 .timeline{display:grid;gap:22px;border:0}
 .experience{--logo:56px;--gap:18px;--x:28px;display:grid;grid-template-columns:var(--logo) minmax(0,1fr);gap:0 var(--gap);padding:24px var(--x) 0;overflow:hidden;background:#f4f7fd;border:1px solid var(--line);border-radius:16px;scroll-margin-top:90px}
@@ -482,7 +485,7 @@ a.company-logo{transition:border-color .2s}a.company-logo:hover{border-color:var
 <header><div class="wrap"><nav><a class="brand" href="#accueil">Elias Ait Hassou</a><div class="links"><div class="lang-menu" translate="no"><button class="lang-toggle" id="lang-toggle" type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="Langue : français"><img class="lang-flag" data-flag="fr" src="assets/img/flags/france.webp" alt="" width="22" height="15"><img class="lang-flag" data-flag="en" src="assets/img/flags/united-kingdom.webp" alt="" width="22" height="15" hidden><span class="lang-code">FR</span><svg class="lang-chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><ul class="lang-drop" id="lang-drop" role="listbox" hidden><li><button type="button" role="option" data-lang="fr" aria-selected="true"><img src="assets/img/flags/france.webp" alt="" width="22" height="15">Français</button></li><li><button type="button" role="option" data-lang="en" aria-selected="false"><img src="assets/img/flags/united-kingdom.webp" alt="" width="22" height="15">English</button></li></ul></div></div></nav></div></header>
 <div id="main">
 <main>
-<section class="hero" id="accueil"><div class="wrap"><div><div class="eyebrow">Data Engineer · Luxembourg</div><h1>Elias<br>Ait Hassou</h1><p class="intro"><span class="in-seg">Data Engineer</span><span class="in-sep"> | </span><span class="in-seg">Building data solutions for impact investing @Innpact Luxembourg</span><span class="in-sep"> | </span><span class="in-seg">Founder @iFrawin.fr</span><span class="in-sep"> | </span><span class="in-seg">Master 2 BI &amp; Data Analytics</span></p><ul class="hero-links"><li><a href="https://www.linkedin.com/in/elias-aithassou/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://github.com/aithassouelias" target="_blank" rel="noopener">GitHub</a></li></ul><div class="actions"><a class="btn primary" href="#experience">Voir mon parcours</a><a class="btn secondary" href="#projets">Découvrir les projets</a></div></div></div></section>
+<section class="hero" id="accueil"><div class="wrap"><div><div class="eyebrow" translate="no"><span class="fields" id="fields">Data Engineering · Business Intelligence · Data Analytics</span></div><h1>Elias<br>Ait Hassou</h1><p class="intro"><span class="in-seg">Data Engineer</span><span class="in-sep"> | </span><span class="in-seg">Building data solutions for impact investing @Innpact Luxembourg</span><span class="in-sep"> | </span><span class="in-seg">Founder @iFrawin.fr</span><span class="in-sep"> | </span><span class="in-seg">Master 2 BI &amp; Data Analytics</span></p><ul class="hero-links"><li><a href="https://www.linkedin.com/in/elias-aithassou/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://github.com/aithassouelias" target="_blank" rel="noopener">GitHub</a></li></ul><div class="actions"><a class="btn primary" href="#experience">Voir mon parcours</a><a class="btn secondary" href="#projets">Découvrir les projets</a></div></div></div></section>
 <section class="block white" id="apropos"><div class="wrap"><div class="head"><div><div class="kicker" data-en="01 / Introduction">01 / Présentation</div><h2 data-en="Who am I?">Qui suis-je ?</h2></div></div><div class="about-grid"><div class="about-text"><p class="copy" data-en="With a &lt;strong&gt;Master’s degree in Business Intelligence &amp;amp; Analytics&lt;/strong&gt;, I moved from data analysis to data engineering by way of consulting, always with the same goal: making data &lt;strong&gt;reliable, usable and genuinely useful for decision-making&lt;/strong&gt;.">Diplômé d’un <strong>master en Business Intelligence &amp; Analytics</strong>, j’ai évolué de l’analyse à l’ingénierie des données en passant par le conseil, avec un même objectif : rendre la donnée <strong>fiable, exploitable et utile à la décision</strong>.</p><p class="copy" data-en="I have worked on a wide range of challenges:">J’ai travaillé sur des problématiques variées :</p><ul class="about-list" data-en="&lt;li&gt;&lt;strong&gt;Cerema&lt;/strong&gt;: public road safety data&lt;/li&gt;&lt;li&gt;&lt;strong&gt;KPMG France&lt;/strong&gt;: designing and presenting BI solutions&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Innpact Luxembourg&lt;/strong&gt;: data analysis and engineering in an international environment&lt;/li&gt;"><li><strong>Cerema</strong> : données publiques de sécurité routière</li><li><strong>KPMG France</strong> : conception et présentation de solutions BI</li><li><strong>Innpact Luxembourg</strong> : analyse et ingénierie des données en environnement international</li></ul><p class="copy" data-en="Today, I am a &lt;strong&gt;Data Engineer at Innpact&lt;/strong&gt;. I build data solutions for the management of &lt;strong&gt;impact investment funds&lt;/strong&gt; and lead projects from scoping to delivery, drawing on data tools and AI as business needs require.">Aujourd’hui, je suis <strong>Data Engineer chez Innpact</strong>. Je développe des solutions data pour la gestion de <strong>fonds d’investissement à impact</strong> et pilote des projets du cadrage à la livraison, en m’appuyant sur les outils data et l’IA selon les besoins métier.</p><p class="copy" data-en="Alongside this, I founded &lt;strong&gt;iFrawin&lt;/strong&gt;, a platform that connects &lt;strong&gt;citizens with non-profit organisations&lt;/strong&gt;. To me, technology should also bring people together and create impact.">En parallèle, j’ai fondé <strong>iFrawin</strong>, une plateforme qui met en relation <strong>citoyens et associations</strong>. Pour moi, la technologie doit aussi créer du lien et de l’impact.</p></div></div></div></section>
 <section class="block" id="experience"><div class="wrap"><div class="head"><div><div class="kicker">02 / Parcours professionnel</div><h2>Expérience</h2></div></div>
 <div class="career-story" aria-label="Mon évolution dans la data">
@@ -556,6 +559,28 @@ a.company-logo{transition:border-color .2s}a.company-logo:hover{border-color:var
 <section class="project-detail" id="project-detail"><div class="wrap"><a class="back" href="#projets" id="back">Retour aux projets</a><div class="detail-wrap"><div class="eyebrow" id="detail-number">PROJET / 01</div><h1 id="detail-title">Titre du projet</h1><p id="detail-description"></p><div class="tags" id="detail-tags"></div><div class="detail-box"><strong>À détailler</strong><br>Contexte et objectif, rôle personnel, approche suivie, technologies utilisées, résultats obtenus et liens vers une démonstration ou le code source.</div></div></div></section>
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
+
+// Hero: the three fields are typed and erased in a loop. Static text if the visitor prefers reduced motion.
+(() => {
+  const box = document.getElementById('fields');
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const words = box.textContent.split(' · ');
+  const full = document.createElement('span');
+  const typed = document.createElement('span');
+  full.className = 'sr-only'; full.textContent = words.join(', ');
+  typed.className = 'typed'; typed.setAttribute('aria-hidden', 'true');
+  box.replaceChildren(full, typed);
+  let w = 0, n = 0, erasing = false;
+  const tick = () => {
+    n += erasing ? -1 : 1;
+    typed.textContent = words[w].slice(0, n);
+    let wait = erasing ? 35 : 75;
+    if (!erasing && n === words[w].length) { erasing = true; wait = 1800; }
+    else if (erasing && n === 0) { erasing = false; w = (w + 1) % words.length; wait = 350; }
+    setTimeout(tick, wait);
+  };
+  tick();
+})();
 
 // Each role can be folded: click its header.
 document.documentElement.classList.add('js');
